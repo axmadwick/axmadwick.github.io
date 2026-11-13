@@ -32,15 +32,15 @@ I'm not sure of my exact age at the time, but snagged the username rancidboy on 
 
 ![Cover art of Jane Doe by Converge]({{site.url}}/images/influences/converge_jane_doe.jpg)
 
-As I got into high school my taste shifted to more heavy music. Metal was fairly popular at the time with bands like Korn and Limp Bizkit being pretty mainstream, but my group of friends preferred something more edgey with hardcore bands like Converge and Dillinger Escape Plan. 
+As I got into high school my taste shifted to more heavy music. Metal was fairly popular at the time with bands like Korn and Limp Bizkit being pretty mainstream, but my group of friends preferred something more edgey with hardcore bands like Dillinger Escape Plan and Poison the Well. 
 
-I only wanted to pick one hardcore album from this era and Dillinger Escape Plan's "Calculating Infinity" is a very close second place (also Refused's "The Shape of Punk to Come"), but ultimately I think Jane Doe best captures the overall sound of what I was listening to.
+It's hard to pick just one specific hardcore album, but Converge probably got the most spins from me at that time with Jane Doe releasing in 2001 not long after getting into the genere. I'd also like to give an honorable mention to Refused's "The Shape of Punk to Come".
 
 ### Built to Spill - Perfect From Now On
 
 ![Cover art of Perfect From Now On by Built To Spill]({{site.url}}/images/influences/built_to_spill_perfect_from_now_on.jpg)
 
-At the same time as I was getting into heavier music I also went in the opposite direction and got into more spacey music with bands like Spiritualized, Sigur Ros and Built to Spill. There was definitely a point in time where I came to the conclusion that Perfect from Now On was the best album ever created. In fact, the name that I started associating with my music "bed eternity" actually originates from the first track of this album, "Randy Described Eternity".
+At the same time as I was getting into heavier music I also went in the opposite direction and got into more spacey music with bands like Spiritualized, Sigur Ros and Built to Spill. There was definitely a point in time where I came to the conclusion that Perfect from Now On was the best album ever created. In fact, the name that I started associating with my music "bed eternity" actually originates from the first track of this album, "Randy Described Eternity" (do you see it?).
 
 ### Radiohead - Kid A
 
@@ -75,13 +75,13 @@ I can't remember exactly what Pat was playing that shifted my mindset, Nas was d
 
 <img src="{{site.url}}/images/influences/the_new_deal_gone_gone_gone.jpg" alt="Cover art of Gone Gone Gone by The New Deal" loading="lazy">
 
-College was also when I started to get into actually dancing to music. The New Deal were one of my favorite bands to go out and see live and dance to. They were a band I much preferred to listen to live rather than their albums, but I did want to capture them here as this was an important part of my musical journey and this album has many of their classic songs like VL Tone.
+In college I also began going to hippie-ish music festivals based on the suggestion of my friends, particularly a festival called "Gathering of the Vibes". The festival was some kind of tribute to the Grateful Dead, who I have always disliked (one of my parent's favorite bands) but there was some music more adjacent to that scene that I liked, especially The New Deal. I didn't listen to their recorded music particularly often, but I did want to capture them here as this was an important part of my musical journey and this album has many of their classic songs like VL Tone.
 
 ### Shpongle - Tales of the Inexpressible
 
 <img src="{{site.url}}/images/influences/shpongle_tales_of_the_inexpressible.jpg" alt="Cover art of Tales of the Inexpressible by Shpongle" loading="lazy">
 
-I also got an appreciating for psychedelic trance around this time in my life. It's not a genre I listen to much in the present day, but I was a big fan of Shpongle, Hallucinogenic, Infected Mushroom and other similar acts at the time.
+I also got an appreciating for psychedelic trance around this time in my life, which is also somewhat adjacent to the jam band scene. It's not a genre I listen to much in the present day, but I was a big fan of Shpongle, Hallucinogenic, Infected Mushroom and other similar acts at the time.
 
 ## Japan (2008 - 2011) / New York City (2011 - 2013)
 
@@ -109,7 +109,7 @@ At this period in life I started to open up to more mainstream hip hop and more 
 
 <img src="{{site.url}}/images/influences/lana_del_rey_ultraviolence.jpg" alt="Cover art of Ultraviolence by Lana Del Rey" loading="lazy">
 
-My intro to Lana Del Rey was hearing the song "West Coast" on the radio in the car. I did a double-take the first time I heard it, like "wait that was really good, I don't usually hear anything I like that much on the radio". After hearing the song I streamed the whole album on Spotify was a fan in short order. I have gone through many Lana Del Rey phases since then and still as of the time of writing there are some albums I haven't listened to at all like Honeymoon, but she's been a huge part of my musical life since first hearing her.
+My intro to Lana Del Rey was hearing the song "West Coast" on the radio in the car. I did a double-take the first time I heard it, like "wait that was really good, I don't usually hear anything I like that much on the radio". After hearing the song I checked out the whole album became a fan in short order. While Ultraviolence is not my favorite Lana album, it was what introduced me to her, and she remains one of my favorite singers to the current day.
 
 ### Anderson .Paak - Malibu
 
@@ -130,3 +130,16 @@ My introduction to Freddie Gibbs was through the Danny Brown song "The Return". 
 <img src="{{site.url}}/images/influences/benny_plugs.jpg" alt="Cover art of The Plugs I Met by Benny the Butcher" loading="lazy">
 
 Freddie Gibbs was actually in a way my link to Griselda, who really solidified that real hip hop was still alive. Spotify shuffle randomly took me to the Westside Gunn song "Brains Flew By (1964 Version)" which caught my attention because the beat uses the same sample as Freddie Gibbs's "Thuggin". From there I began exploring the Griselda catalog. While The Plugs I Met is only a short 5 song EP everything about it is perfect. Benny is going bar for bar with legends like Jadakiss and Black Thought and they are all shining.
+
+### Billie Eilish - Hit Me Hard and Soft
+
+<img src="{{site.url}}/images/influences/billie_hard_and_soft.jpg" alt="Cover art of Hit Me Hard and Soft by Billie Eilish" loading="lazy">
+
+As I've gotten older I've opened up even more to more traditional popular music, and really just appreciating the artist for their talent. If you listen to Billie Eilish's "Hit Me Hard and Soft" it's clear that she knows how to sing. The music still has to fit the right vibe and aesthetic, which she absolutely does on this record
+
+### Daft Punk - Discovery
+
+<img src="{{site.url}}/images/influences/daft-punk-discovery.jpg" alt="Cover art of Discovery by Daft Punk" loading="lazy">
+
+This album could show up as an influence from many phases of my life. I
+played it regularly in my car in high school (although I always skipped One More Time). As a parent it's difficult to find music that your kids will agree with you that it's good. I know I felt that way listening to my parent's music. But this one is just undeniable. We listen to it whenever we want a burst of energy (and I actually really like One More Time now and don't skip it anymore)
