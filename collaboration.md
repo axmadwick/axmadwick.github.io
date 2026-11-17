@@ -6,7 +6,7 @@ permalink: /collaboration/
 
 # Collaboration
 
-<img src="{{site.url}}/images/ax_oct_2026@300x300.jpg" alt="A photo of me">
+<img src="{{site.url}}/images/ax_nov_2026@300x300.jpg" alt="A photo of me">
 
 ## Summary
 
