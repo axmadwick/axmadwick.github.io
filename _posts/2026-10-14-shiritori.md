@@ -104,6 +104,6 @@ title: Shiritori
 	<li>Vocals: AX MADWICK</li>
 	<li>Vocals: JYNS</li>
 	<li>Vocals: shiv</li>
-	<li>Production: AX MADWICK</li>
+	<li>Production, Mixing: AX MADWICK</li>
 </ul>
 

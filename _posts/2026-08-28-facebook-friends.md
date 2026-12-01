@@ -30,6 +30,8 @@ title: Facebook Friend
 		</a></li>
 	</ul>
 
+<p>The song is about the modern phenomenon of seeing updates from old friends on Facebook that you wouldn't have normally kept up with at all, and watching how those people develop, in some cases for the worse, like watching an old friend go MAGA.</p>
+
 <h2>Lyrics</h2>
 
 <h3>Verse 1</h3>
