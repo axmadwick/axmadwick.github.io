@@ -36,6 +36,6 @@ For truly collaborative endeavors I am a proponent of the Freddie Gibbs & Madlib
 
 Again, first and foremost, step one is let's make something dope. Then let's take a look at what we did and agree how our artist names will be included / featured / credited on a case-by-case basis based on the level of contribution each of us had.
 
-## IRL
+## #IRL
 
 I am interested in linking up with artists with similar <a href="{{site.url}}/influences">taste</a> and <a href="{{site.url}}">style</a> that live near me. If you're  in (Northern) Westchester County, NY, and bored by the classic rock dominated local music scene let's connect. I'm looking to work with people who want to push the envelope and do something original, both live and recorded.

@@ -6,7 +6,9 @@ permalink: /influences/
 
 # Influences
 
-Below is a list of music that I've listened to and has influenced the music I make. The list is broken into sections which represent different chapters in my life.
+Below is a list of music that I've listened to and has influenced the music I make. The list is broken into sections which represent different chapters in my life. 
+
+It is listed in chronological order starting from late elementary school, which is when I started to develop my own unique taste.
 
 ## Late Elementary / Middle School (1995 - 1999)
 
