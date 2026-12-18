@@ -34,6 +34,8 @@ layout: landing
   {% if page.og_image %}
   <meta property="og:image" content="{{site.url}}/images/{{ page.og_image }}">
   {% endif %}
+
+  {% include meta-pixel.html %}
   <style>
     html,
     body {
