@@ -6,7 +6,7 @@ permalink: /about/
 
 # About
 
-<img src="{{site.url}}/images/ax@300x300.jpg" alt="A photo of me">
+<img src="{{site.url}}/images/ax_nov_2026_clean@600x600.jpg" alt="A photo of me" width="300" height="300">
 
 AX MADWICK is a producer/artist who makes alternative/experimental hip-hop and electronic music. With themes ranging from technology to social/political issues to parenthood, his music reflects his experience as an elder-millennial living in the suburbs of New York City. 
 
