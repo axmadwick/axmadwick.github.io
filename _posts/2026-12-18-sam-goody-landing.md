@@ -3,11 +3,9 @@ layout: landing
 title: Sam Goody
 canonical: https://axmadwick.com/sam-goody
 ---
-<div class="track__art" style="padding-bottom: 20px; padding-top: 20px">
-<img src="{{site.url}}/images/sam-goody@800x800.jpg" alt="Cover art for Sam Goody" width="500">
-</div>
 <div class="track__links">
-	<iframe style="border: 0; width: 100%; height: 120px; width: 100% !important; max-width: 100% !important; display: block;" src="https://bandcamp.com/EmbeddedPlayer/track=1594001274/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=none/transparent=true/" seamless><a href="https://axmadwick.bandcamp.com/track/sam-goody">Sam Goody by AX MADWICK</a></iframe>
+<iframe style="border: 0; width: 100%; height: 120px; padding-top: 20px" src="https://bandcamp.com/EmbeddedPlayer/track=1594001274/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://axmadwick.bandcamp.com/track/sam-goody">Sam Goody by AX MADWICK</a></iframe>
+
 	<ul class="stream-links">
   <li>
     <a href="https://open.spotify.com/track/0BkpsGT1iRtMEYzJVYG6qn?si=3cecab3c923e4a25" target="_blank" rel="noopener">
@@ -24,7 +22,7 @@ canonical: https://axmadwick.com/sam-goody
   <li>
     <a href="https://axmadwick.bandcamp.com/track/sam-goody" target="_blank" rel="noopener">
       <img src="{{site.url}}/images/bandcamp-logotype-light-128.png" alt="Bandcamp">
-      <span class="stream-cta">Buy / Stream</span>
+      <span class="stream-cta">Buy</span>
     </a>
   </li>
   <li>
@@ -41,9 +39,15 @@ canonical: https://axmadwick.com/sam-goody
   </li>
 </ul>
 <p>Remember what music used to be like? You'd hear a song you liked on the radio or MTV. Then you'd ask your mom to drive you to Sam Goody. There, you'd use the listening station to try to hear as much of the album as possible and decide if you want to buy it. Now, listeners have the entire universe of music at their fingertips.</p> 
-<p>"Sam Goody" is a reflection on this shift, questioning whether technological advances have actually improved the experience of listening to music</p>
+<p>"Sam Goody" is a reflection on this shift, questioning whether technological advances have actually improved our relationship with music</p>
 
 <h2>Lyrics</h2>
+
+<p>
+  <em>(Sample)</em><br>
+  <em>I miss the community of the record store</em><br>
+  <em>Now, you're trusting Spotify to deliver the right stuff</em>
+</p>
 
 <p>
 When I stepped inside<br> 
