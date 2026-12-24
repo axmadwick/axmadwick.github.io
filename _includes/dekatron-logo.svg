@@ -1,6 +1,20 @@
-<svg style="margin-top: 25px" width="201.719" height="32.438" viewBox="0 0 2020 320" xmlns="http://www.w3.org/2000/svg">
-  <path id="Path"
-        fill="#ffffff" stroke="none" stroke-width="1"
+<svg class="ax-logo-svg" style="margin-top: 25px" width="201.719" height="32.438" viewBox="0 0 2020 320" xmlns="http://www.w3.org/2000/svg"
+     onmouseenter="document.getElementById('shimmer-anim').beginElement()">
+    <defs>
+    <linearGradient id="shimmer-grad" gradientTransform="rotate(20)">
+      <stop offset="0%" stop-color="#00fffc" stop-opacity="0" />
+      <stop offset="30%" stop-color="#00fffc" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#00fffc" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#00fffc" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00fffc" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="logo-clip">
+      <use href="#logo-path" />
+    </clipPath>
+  </defs>
+
+  <path id="logo-path" fill="#ffffff" stroke="none" stroke-width="1" 
         d="M 86.41,38.00
            C 81.05,38.00 79.03,39.02 75.02,42.70
              75.02,42.70 31.12,83.59 31.12,83.59
@@ -269,4 +283,8 @@
              1921.88,177.91 1955.38,214.19 1955.38,214.19
              1962.06,221.25 1963.75,225.62 1963.75,235.70
              1963.75,235.70 1963.75,266.28 1963.75,266.28 Z" />
+
+  <g clip-path="url(#logo-clip)">
+    <rect class="shimmer-rect" x="-600" y="0" width="600" height="320" fill="url(#shimmer-grad)" />
+  </g>
 </svg>
