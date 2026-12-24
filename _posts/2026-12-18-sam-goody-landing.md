@@ -8,7 +8,7 @@ canonical: https://axmadwick.com/sam-goody
 
 	<ul class="stream-links">
   <li>
-    <a href="https://open.spotify.com/track/0BkpsGT1iRtMEYzJVYG6qn?si=3cecab3c923e4a25" target="_blank" rel="noopener">
+    <a href="https://open.spotify.com/track/0BkpsGT1iRtMEYzJVYG6qn" target="_blank" rel="noopener">
       <img src="{{site.url}}/images/spotify_logo_green.png" alt="Spotify">
       <span class="stream-cta">Listen</span>
     </a>
@@ -26,13 +26,13 @@ canonical: https://axmadwick.com/sam-goody
     </a>
   </li>
   <li>
-    <a href="https://music.youtube.com/watch?v=pr5K6lqbfkc&list=RDAMVMpr5K6lqbfkc" target="_blank" rel="noopener">
+    <a href="https://music.youtube.com/watch?v=pr5K6lqbfkc" target="_blank" rel="noopener">
       <img src="{{site.url}}/images/youtube_logo.svg" alt="YouTube Music">
       <span class="stream-cta">Listen</span>
     </a>
   </li>
   <li>
-    <a href="https://tidal.com/track/581800213/u" target="_blank" rel="noopener">
+    <a href="https://tidal.com/track/581800213" target="_blank" rel="noopener">
       <img src="{{site.url}}/images/tidal_logo.png" alt="Tidal">
       <span class="stream-cta">Listen</span>
     </a>
