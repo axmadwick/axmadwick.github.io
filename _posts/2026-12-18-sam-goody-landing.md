@@ -38,6 +38,8 @@ canonical: https://axmadwick.com/sam-goody
     </a>
   </li>
 </ul>
+<img src="{{site.url}}/images/sam-goody@800x800.jpg" alt="Cover art for Sam Goody" width="400" style="width: 100%; max-width: 800px;">
+</div>
 <p>Remember what music used to be like? You'd hear a song you liked on the radio or MTV. Then you'd ask your mom to drive you to Sam Goody. There, you'd use the listening station to try to hear as much of the album as possible and decide if you want to buy it. Now, listeners have the entire universe of music at their fingertips.</p> 
 <p>"Sam Goody" is a reflection on this shift, questioning whether technological advances have actually improved our relationship with music</p>
 
