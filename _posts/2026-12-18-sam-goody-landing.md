@@ -3,9 +3,8 @@ layout: landing
 title: Sam Goody
 canonical: https://axmadwick.com/sam-goody
 ---
-<div class="track__links">
-<iframe style="border: 0; width: 100%; height: 120px; padding-top: 20px" src="https://bandcamp.com/EmbeddedPlayer/track=1594001274/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://axmadwick.bandcamp.com/track/sam-goody">Sam Goody by AX MADWICK</a></iframe>
 
+<div class="track__links">
 	<ul class="stream-links">
   <li>
     <a href="https://open.spotify.com/track/0BkpsGT1iRtMEYzJVYG6qn" target="_blank" rel="noopener">
